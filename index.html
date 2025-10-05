@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tag Questions — Grade 4 (Bilingual Study Note + Pop Quiz)</title>
+<style>
+  :root{
+    --bg:#fffdf7;
+    --card:#ffffff;
+    --accent:#ff9f1c;    /* warm orange */
+    --accent2:#2ec4b6;   /* teal */
+    --accent3:#ffd166;   /* golden */
+    --ok:#2ecc71;
+    --bad:#e74c3c;
+    --muted:#666;
+    --ink:#111;
+  }
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:"Times New Roman","TH Sarabun New",serif;line-height:1.35}
+  .wrap{max-width:1000px;margin:0 auto;padding:16px 14px 90px}
+  header{
+    background: linear-gradient(120deg,var(--accent),var(--accent2));
+    color:#fff;border-bottom:6px solid var(--accent3);
+    position:sticky;top:0;z-index:30;
+  }
+  header .inner{max-width:1000px;margin:0 auto;padding:14px}
+  h1{margin:0 0 4px 0;font-size:28px;font-weight:700;letter-spacing:.2px}
+  .subtitle{opacity:.97;font-size:16px}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+  @media(min-width:960px){ .grid{grid-template-columns:1fr 1fr} }
+  .card{
+    background:var(--card);border-radius:18px;padding:16px;
+    box-shadow:0 8px 24px rgba(0,0,0,.06), inset 0 0 0 1px rgba(0,0,0,.04)
+  }
+  .sec-title{margin:0 0 8px 0;font-size:22px}
+  .small{font-size:13px;color:#444}
+  .th{color:#333}
+  .pill{display:inline-block;background:#fff;color:#000;padding:6px 10px;border-radius:999px;border:1px solid rgba(0,0,0,.08)}
+  .flex{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .timerbar{height:10px;background:#ffe6d9;border-radius:10px;overflow:hidden;margin-top:8px}
+  .timerfill{height:100%;background:#1abc9c;width:100%;transition:width .8s linear}
+  .btn{
+    background:linear-gradient(120deg,var(--accent2),var(--accent));
+    color:#fff;border:none;padding:12px 16px;border-radius:12px;font-weight:700;cursor:pointer;
+    box-shadow:0 8px 20px rgba(0,0,0,.12)
+  }
+  .btn.secondary{background:linear-gradient(120deg,#7bdff2,#b2f7ef);color:#063}
+  .btn:disabled{filter:grayscale(0.8);opacity:.7;cursor:not-allowed}
+  .q{margin:12px 0 8px;font-weight:700}
+  .options label{display:block;margin:6px 0;padding:10px;border-radius:12px;border:1px solid #eee;cursor:pointer;background:#fff}
+  .options input{margin-right:6px}
+  select{padding:10px;border-radius:12px;border:1px solid #ddd;background:#fff}
+  .row{margin:10px 0 14px}
+  .hint{color:var(--muted);font-size:14px}
+  .correct{border-color:#b8e994;background:#f6fffa}
+  .incorrect{border-color:#ffb8b8;background:#fff7f7}
+  .score.ok{color:var(--ok)} .score.bad{color:var(--bad)}
+  .tag{display:inline-block;background:#f1f8ff;border:1px solid #d0e7ff;border-radius:12px;padding:2px 8px;margin:2px 4px 0 0;font-size:12px}
+  .em{font-size:22px}
+  .footnote{font-size:12px;color:#555}
+  .sticky-actions{position:fixed;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:50}
+  .callout{background:#fff7e6;border-left:6px solid var(--accent);padding:10px;border-radius:12px}
+  .two{display:grid;grid-template-columns:1fr;gap:10px}
+  @media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+  code{background:#f7f7f7;border:1px solid #eee;padding:2px 6px;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <h1>Tag Questions — Grade 4 (EN-TH) ✨</h1>
+    <div class="subtitle">
+      <span>Asian English Olympiad Prep (G4–G5) — Study Note + Pop Quiz</span>
+      <div class="flex" style="margin-top:8px">
+        <div class="pill">⏳ Timer: <b id="countdown">15:00</b></div>
+        <div class="pill">🧩 Items: 20</div>
+        <div class="pill">⚡ Auto-submit at 15:00</div>
+      </div>
+      <div class="timerbar"><div id="timerfill" class="timerfill"></div></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ===================== STUDY NOTE ===================== -->
+  <div class="card">
+    <h2 class="sec-title">📚 Friendly Study Note — Tag Questions / โน้ตสรุปเรื่อง “Tag Questions”</h2>
+    <p><span class="em">🤔 What are tag questions?</span> They are short questions added to the end of a statement to check information, ask for confirmation, or keep a conversation friendly.</p>
+    <p><span class="th">คือคำถามสั้น ๆ ที่เติมท้ายประโยคบอกเล่า เพื่อเช็กความถูกต้อง ขอการยืนยัน หรือทำให้การสนทนาฟังดูนุ่มนวล</span></p>
+
+    <div class="two">
+      <div class="callout">
+        <b>Basic Form / โครงสร้างพื้นฐาน</b><br/>
+        <code>Statement, (auxiliary) + (subject pronoun) ?</code><br/>
+        <ul class="small">
+          <li>Positive statement → <b>negative tag</b> (บอกเล่าเป็นบวก → แท็กเป็นลบ) <br/>e.g., <i>She is Thai, <b>isn’t she</b>?</i></li>
+          <li>Negative statement → <b>positive tag</b> (บอกเล่าเป็นลบ → แท็กเป็นบวก) <br/>e.g., <i>He isn’t here, <b>is he</b>?</i></li>
+        </ul>
+      </div>
+      <div class="callout">
+        <b>Pick the Auxiliary / เลือกกริยาช่วยให้ถูก</b>
+        <ul class="small">
+          <li><b>be</b> → repeat <b>be</b>: <i>It <b>is</b> late, <b>isn’t</b> it?</i></li>
+          <li><b>have</b> (perfect) → repeat <b>have</b>: <i>They <b>have</b> finished, <b>haven’t</b> they?</i></li>
+          <li><b>Modals</b> (can, will, should, must…) → repeat the modal: <i>You <b>can</b> swim, <b>can’t</b> you?</i></li>
+          <li><b>Present Simple</b> (no auxiliary) → <b>do/does</b>: <i>She likes cats, <b>doesn’t</b> she?</i></li>
+          <li><b>Past Simple</b> (no auxiliary) → <b>did</b>: <i>They visited, <b>didn’t</b> they?</i></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="two" style="margin-top:10px">
+      <div class="callout">
+        <b>Pronoun Match / สรรพนามต้องตรงกับประธาน</b>
+        <ul class="small">
+          <li><i>Sam</i> → <b>he</b>, <i>Mary</i> → <b>she</b>, <i>Sam and Mary</i> → <b>they</b></li>
+          <li><i>The dog</i> → <b>it</b>, <i>the children</i> → <b>they</b></li>
+          <li><i>Everyone / nobody</i> → usually tag with <b>they</b> (modern English): <i>Everyone is ready, <b>aren’t they</b>?</i></li>
+        </ul>
+      </div>
+      <div class="callout">
+        <b>Special Cases / กรณีพิเศษ</b>
+        <ul class="small">
+          <li><b>I am</b> → common tag is <b>aren’t I?</b> (informal), or <b>am I not?</b> (formal)</li>
+          <li><b>Let’s …</b> → tag is <b>shall we?</b></li>
+          <li><b>Imperatives</b> (orders/requests): <i>Open the window, <b>will you</b>?</i> / <i>Don’t be late, <b>will you</b>?</i></li>
+          <li>Negative words (<i>nobody, nothing</i>) make the statement negative → use a <b>positive</b> tag: <i>Nobody called, <b>did they</b>?</i></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="two" style="margin-top:10px">
+      <div class="callout">
+        <b>Intonation / น้ำเสียง</b>
+        <ul class="small">
+          <li><b>Rising</b> (↗) when you are <i>not sure</i>: <i>You finished, <b>didn’t you</b>↗?</i></li>
+          <li><b>Falling</b> (↘) when you expect <i>agreement</i>: <i>It’s a nice day, <b>isn’t it</b>↘.</i></li>
+        </ul>
+      </div>
+      <div class="callout">
+        <b>Quick Examples / ตัวอย่างเร็ว ๆ</b>
+        <ul class="small">
+          <li>He <b>is</b> happy, <b>isn’t</b> he? 😊</li>
+          <li>They <b>don’t</b> like spicy food, <b>do</b> they? 🌶️</li>
+          <li>We <b>will</b> win, <b>won’t</b> we? 🏆</li>
+          <li>I’m part of the team, <b>aren’t</b> I? 🤝</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CONTROLS ===================== -->
+  <div class="grid">
+    <div class="card">
+      <h2 class="sec-title">👩‍🎓 Student Info / ข้อมูลนักเรียน</h2>
+      <div class="row">
+        <label>Name / ชื่อ–นามสกุล</label>
+        <input id="studentName" type="text" placeholder="Your name / ชื่อ" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccc">
+      </div>
+      <div class="row small hint">
+        Press <b>Start</b> to begin. Timer starts immediately. / กด <b>เริ่มทำ</b> เพื่อเริ่ม ตัวจับเวลาจะเริ่มทันที
+      </div>
+      <button id="startBtn" class="btn">▶ Start / เริ่มทำ</button>
+      <button id="resetBtn" class="btn secondary" disabled>↺ Retake / ทำใหม่</button>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title">📝 Instructions / คำชี้แจง</h2>
+      <ul class="small">
+        <li>Q1–5: Facts/Knowledge (พื้นฐาน) 📖</li>
+        <li>Q6–10: True/False (ถูก/ผิด) ✅❌</li>
+        <li>Q11–15: Matching (จับคู่แท็กให้ถูก) 🔗</li>
+        <li>Q16–20: Context/Analysis (เลือกแท็กตามบริบท) 🧠</li>
+        <li>Time: <b>15 minutes</b>. Auto-submit when time ends. ⏰</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== QUIZ ===================== -->
+  <form id="quizForm" class="grid" style="margin-top:14px">
+
+    <!-- Section A: Q1–5 Facts/Knowledge -->
+    <div class="card">
+      <h2 class="sec-title">A) Facts / ความรู้พื้นฐาน — Q1–5</h2>
+
+      <div class="q">Q1. Which structure is correct for a tag question? <span class="th">โครงสร้างใดถูกต้องสำหรับแท็กคำถาม</span></div>
+      <div class="options" data-q="Q1">
+        <label><input type="radio" name="Q1" value="A"> A) main verb + noun</label>
+        <label><input type="radio" name="Q1" value="B"> B) auxiliary + subject pronoun</label>
+        <label><input type="radio" name="Q1" value="C"> C) adjective + adverb</label>
+        <label><input type="radio" name="Q1" value="D"> D) preposition + object</label>
+      </div>
+
+      <div class="q">Q2. A positive statement usually takes a ______ tag. <span class="th">ประโยคบอกเล่าเชิงบวกมักใช้แท็กแบบใด</span></div>
+      <div class="options" data-q="Q2">
+        <label><input type="radio" name="Q2" value="A"> A) positive</label>
+        <label><input type="radio" name="Q2" value="B"> B) negative</label>
+        <label><input type="radio" name="Q2" value="C"> C) any</label>
+        <label><input type="radio" name="Q2" value="D"> D) rising</label>
+      </div>
+
+      <div class="q">Q3. Present Simple (no auxiliary) uses ______ in the tag. <span class="th">Present Simple (ไม่มีกริยาช่วย) ใช้คำใดในแท็ก</span></div>
+      <div class="options" data-q="Q3">
+        <label><input type="radio" name="Q3" value="A"> A) do/does</label>
+        <label><input type="radio" name="Q3" value="B"> B) is/are</label>
+        <label><input type="radio" name="Q3" value="C"> C) have/has</label>
+        <label><input type="radio" name="Q3" value="D"> D) will</label>
+      </div>
+
+      <div class="q">Q4. Past Simple (no auxiliary) uses ______ in the tag. <span class="th">Past Simple (ไม่มีกริยาช่วย) ใช้คำใดในแท็ก</span></div>
+      <div class="options" data-q="Q4">
+        <label><input type="radio" name="Q4" value="A"> A) did</label>
+        <label><input type="radio" name="Q4" value="B"> B) had</label>
+        <label><input type="radio" name="Q4" value="C"> C) would</label>
+        <label><input type="radio" name="Q4" value="D"> D) can</label>
+      </div>
+
+      <div class="q">Q5. “Let’s go, ______?” <span class="th">“ไปกันเถอะ, ______?”</span></div>
+      <div class="options" data-q="Q5">
+        <label><input type="radio" name="Q5" value="A"> A) will you</label>
+        <label><input type="radio" name="Q5" value="B"> B) shall we</label>
+        <label><input type="radio" name="Q5" value="C"> C) aren’t we</label>
+        <label><input type="radio" name="Q5" value="D"> D) do we</label>
+      </div>
+    </div>
+
+    <!-- Section B: Q6–10 True/False -->
+    <div class="card">
+      <h2 class="sec-title">B) True / False — Q6–10 (ถูก/ผิด)</h2>
+
+      <div class="q">Q6. With the verb “be,” we repeat “be” in the tag. <span class="th">ถ้าใช้กริยา “be” ให้ใช้ “be” ในแท็กด้วย</span></div>
+      <div class="options" data-q="Q6">
+        <label><input type="radio" name="Q6" value="T"> True</label>
+        <label><input type="radio" name="Q6" value="F"> False</label>
+      </div>
+
+      <div class="q">Q7. After “nobody,” we should use a negative tag. <span class="th">หลัง “nobody” ต้องใช้แท็กลบ</span></div>
+      <div class="options" data-q="Q7">
+        <label><input type="radio" name="Q7" value="T"> True</label>
+        <label><input type="radio" name="Q7" value="F"> False</label>
+      </div>
+
+      <div class="q">Q8. The pronoun in the tag must match the subject. <span class="th">สรรพนามในแท็กต้องตรงกับประธาน</span></div>
+      <div class="options" data-q="Q8">
+        <label><input type="radio" name="Q8" value="T"> True</label>
+        <label><input type="radio" name="Q8" value="F"> False</label>
+      </div>
+
+      <div class="q">Q9. “I am fast, amn’t I?” is the standard tag in modern English. <span class="th">“I am…, amn’t I?” เป็นรูปมาตรฐาน</span></div>
+      <div class="options" data-q="Q9">
+        <label><input type="radio" name="Q9" value="T"> True</label>
+        <label><input type="radio" name="Q9" value="F"> False</label>
+      </div>
+
+      <div class="q">Q10. With modals, use the same modal in the tag. <span class="th">ถ้าเป็น modal ให้ใช้ modal เดิมในแท็ก</span></div>
+      <div class="options" data-q="Q10">
+        <label><input type="radio" name="Q10" value="T"> True</label>
+        <label><input type="radio" name="Q10" value="F"> False</label>
+      </div>
+    </div>
+
+    <!-- Section C: Q11–15 Matching -->
+    <div class="card">
+      <h2 class="sec-title">C) Matching / จับคู่ — Q11–15</h2>
+      <p class="hint">Choose the correct tag. / เลือกแท็กที่ถูกต้อง</p>
+
+      <div class="row">
+        <div class="q">Q11. She is Thai, ____</div>
+        <select name="Q11">
+          <option value="">— Select —</option>
+          <option>isn't she?</option>
+          <option>is she?</option>
+          <option>doesn't she?</option>
+          <option>won't she?</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div class="q">Q12. They play football, ____</div>
+        <select name="Q12">
+          <option value="">— Select —</option>
+          <option>don't they?</option>
+          <option>aren't they?</option>
+          <option>didn't they?</option>
+          <option>does they?</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div class="q">Q13. He didn’t come, ____</div>
+        <select name="Q13">
+          <option value="">— Select —</option>
+          <option>did he?</option>
+          <option>does he?</option>
+          <option>didn't he?</option>
+          <option>is he?</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div class="q">Q14. We will win, ____</div>
+        <select name="Q14">
+          <option value="">— Select —</option>
+          <option>won't we?</option>
+          <option>will we?</option>
+          <option>don't we?</option>
+          <option>aren't we?</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div class="q">Q15. Let’s help, ____</div>
+        <select name="Q15">
+          <option value="">— Select —</option>
+          <option>shall we?</option>
+          <option>will you?</option>
+          <option>aren't we?</option>
+          <option>do we?</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Section D: Q16–20 Context/Analysis -->
+    <div class="card">
+      <h2 class="sec-title">D) Context / วิเคราะห์ตามบริบท — Q16–20</h2>
+
+      <div class="q">Q16. It’s hot today, ____ <span class="th">วันนี้อากาศร้อน, ____</span></div>
+      <div class="options" data-q="Q16">
+        <label><input type="radio" name="Q16" value="A"> A) isn’t it?</label>
+        <label><input type="radio" name="Q16" value="B"> B) is it?</label>
+        <label><input type="radio" name="Q16" value="C"> C) doesn’t it?</label>
+        <label><input type="radio" name="Q16" value="D"> D) won’t it?</label>
+      </div>
+
+      <div class="q">Q17. You can swim, ____ <span class="th">เธอว่ายน้ำเป็น, ____</span></div>
+      <div class="options" data-q="Q17">
+        <label><input type="radio" name="Q17" value="A"> A) can you?</label>
+        <label><input type="radio" name="Q17" value="B"> B) can’t you?</label>
+        <label><input type="radio" name="Q17" value="C"> C) do you?</label>
+        <label><input type="radio" name="Q17" value="D"> D) will you?</label>
+      </div>
+
+      <div class="q">Q18. He doesn’t like milk, ____ <span class="th">เขาไม่ชอบนม, ____</span></div>
+      <div class="options" data-q="Q18">
+        <label><input type="radio" name="Q18" value="A"> A) does he?</label>
+        <label><input type="radio" name="Q18" value="B"> B) doesn’t he?</label>
+        <label><input type="radio" name="Q18" value="C"> C) is he?</label>
+        <label><input type="radio" name="Q18" value="D"> D) will he?</label>
+      </div>
+
+      <div class="q">Q19. Everyone is ready, ____ <span class="th">ทุกคนพร้อมแล้ว, ____</span></div>
+      <div class="options" data-q="Q19">
+        <label><input type="radio" name="Q19" value="A"> A) are they?</label>
+        <label><input type="radio" name="Q19" value="B"> B) isn’t he?</label>
+        <label><input type="radio" name="Q19" value="C"> C) aren’t they?</label>
+        <label><input type="radio" name="Q19" value="D"> D) is it?</label>
+      </div>
+
+      <div class="q">Q20. I’m part of the team, ____ <span class="th">ฉันเป็นส่วนหนึ่งของทีม, ____</span></div>
+      <div class="options" data-q="Q20">
+        <label><input type="radio" name="Q20" value="A"> A) aren’t I?</label>
+        <label><input type="radio" name="Q20" value="B"> B) am I?</label>
+        <label><input type="radio" name="Q20" value="C"> C) are I?</label>
+        <label><input type="radio" name="Q20" value="D"> D) do I?</label>
+      </div>
+    </div>
+  </form>
+
+  <!-- ===================== REPORT ===================== -->
+  <div id="report" class="card hidden">
+    <h2 class="sec-title">📊 Grading Report / รายงานผล</h2>
+    <div id="scoreline" class="q"></div>
+    <div id="breakdown" class="small"></div>
+    <div id="strengths" style="margin-top:10px"></div>
+    <div id="weaknesses" style="margin-top:6px"></div>
+    <hr style="margin:14px 0">
+    <h3 class="sec-title" style="font-size:20px">📆 3-Month Study Plan / แผนเรียน 3 เดือน</h3>
+    <div id="studyplan" class="small"></div>
+    <p class="footnote">Tip: Use “Retake / ทำใหม่” to try again and improve specific skills.</p>
+  </div>
+</div>
+
+<div class="sticky-actions">
+  <button id="submitBtn" class="btn" disabled>✅ Submit Now / ส่งคำตอบ</button>
+</div>
+
+<script>
+  // ===== Answer Key with skill tags for analytics =====
+  const KEY = {
+    Q1:{ans:'B', tags:['structure']},
+    Q2:{ans:'B', tags:['polarity']},
+    Q3:{ans:'A', tags:['do_present']},
+    Q4:{ans:'A', tags:['do_past']},
+    Q5:{ans:'B', tags:['lets']},
+
+    Q6:{ans:'T', tags:['be']},
+    Q7:{ans:'F', tags:['neg_words']},
+    Q8:{ans:'T', tags:['pronoun']},
+    Q9:{ans:'F', tags:['i_am']},
+    Q10:{ans:'T', tags:['modal']},
+
+    Q11:{ans:"isn't she?", tags:['be','positive_main','pronoun']},
+    Q12:{ans:"don't they?", tags:['do_present','positive_main','pronoun']},
+    Q13:{ans:"did he?", tags:['do_past','negative_main','pronoun']},
+    Q14:{ans:"won't we?", tags:['modal','positive_main']},
+    Q15:{ans:"shall we?", tags:['lets','imperative']},
+
+    Q16:{ans:'A', tags:['be','positive_main']},              // isn’t it?
+    Q17:{ans:'B', tags:['modal','positive_main']},           // can’t you?
+    Q18:{ans:'A', tags:['do_present','negative_main']},      // does he?
+    Q19:{ans:'C', tags:['be','everyone']},                   // aren’t they?
+    Q20:{ans:'A', tags:['i_am']},                            // aren’t I?
+  };
+  const sections = {A:[1,2,3,4,5], B:[6,7,8,9,10], C:[11,12,13,14,15], D:[16,17,18,19,20]};
+
+  // ===== Timer & Controls =====
+  let started=false, timer=null, totalSec=15*60, remaining=totalSec;
+  const cd=document.getElementById('countdown');
+  const fill=document.getElementById('timerfill');
+  const form=document.getElementById('quizForm');
+  const startBtn=document.getElementById('startBtn');
+  const resetBtn=document.getElementById('resetBtn');
+  const submitBtn=document.getElementById('submitBtn');
+  const report=document.getElementById('report');
+
+  function fmt(sec){ const m=Math.floor(sec/60), s=sec%60; return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`; }
+  function enableForm(on){ [...form.querySelectorAll('input,select')].forEach(el=>el.disabled=!on); submitBtn.disabled=!on; }
+  function startTimer(){
+    remaining=totalSec; cd.textContent=fmt(remaining); fill.style.width='100%';
+    timer=setInterval(()=>{
+      remaining--; if(remaining<0) remaining=0;
+      cd.textContent=fmt(remaining);
+      fill.style.width=(remaining/totalSec*100).toFixed(2)+'%';
+      if(remaining<=0){ clearInterval(timer); autoSubmit(); }
+    },1000);
+  }
+  function autoSubmit(){ if(!started) return; submitQuiz(true); }
+
+  function highlightContainer(i,isCorrect){
+    const qn='Q'+i;
+    // prefer container: radios -> [data-q], selects -> parent .row
+    const sel=form.querySelector(`select[name="${qn}"]`);
+    const box = sel ? sel.parentElement : form.querySelector(`[data-q="${qn}"]`);
+    if(!box) return;
+    box.classList.remove('correct','incorrect');
+    box.classList.add(isCorrect?'correct':'incorrect');
+  }
+
+  function getVal(qn){
+    const radios=form.querySelectorAll(`input[name="${qn}"]`);
+    if(radios.length){ const r=[...radios].find(x=>x.checked); return r?r.value:''; }
+    const sel=form.querySelector(`select[name="${qn}"]`); return sel? (sel.value||'') : '';
+  }
+
+  function grade(){
+    let total=0, correct=0;
+    const perSection={A:{t:0,c:0},B:{t:0,c:0},C:{t:0,c:0},D:{t:0,c:0}};
+    const tagStats={};
+    for(let i=1;i<=20;i++){
+      const qn='Q'+i, val=getVal(qn), key=KEY[qn].ans;
+      const ok = val===key;
+      total++; if(ok) correct++;
+      // section counter
+      for(const s in sections){ if(sections[s].includes(i)){ perSection[s].t++; if(ok) perSection[s].c++; } }
+      // tags
+      KEY[qn].tags.forEach(tag=>{
+        if(!tagStats[tag]) tagStats[tag]={t:0,c:0};
+        tagStats[tag].t++; if(ok) tagStats[tag].c++;
+      });
+      // visuals
+      highlightContainer(i, ok);
+    }
+    return {total,correct,perSection,tagStats};
+  }
+
+  function renderReport(res, auto=false){
+    const name=(document.getElementById('studentName').value||'Student').trim();
+    const pct=Math.round(res.correct/res.total*100);
+    document.getElementById('scoreline').innerHTML =
+      `👤 <b>${name}</b> — <span class="score ${pct>=70?'ok':'bad'}">${res.correct}/${res.total} (${pct}%)</span>` +
+      (auto?` <span class="pill" style="margin-left:8px">⏰ Auto-submitted</span>`:'');
+    const mk=s=>`${res.perSection[s].c}/${res.perSection[s].t}`;
+    document.getElementById('breakdown').innerHTML =
+      `<div class="row"><b>Section Scores</b> — A:${mk('A')} · B:${mk('B')} · C:${mk('C')} · D:${mk('D')}</div>`;
+
+    // strengths & weaknesses
+    const strengths=[], weaknesses=[];
+    for(const tag in res.tagStats){
+      const {t,c}=res.tagStats[tag]; const acc=t?(c/t):0;
+      if(t>=2 && acc>=0.8) strengths.push([tag,c,t]);
+      if(acc<=0.5) weaknesses.push([tag,c,t]);
+    }
+    const labelMap={
+      structure:'structure',
+      polarity:'positive/negative pairing',
+      do_present:'do/does (present)',
+      do_past:'did (past)',
+      be:'BE verb tags',
+      modal:'modals (can/will/should…)',
+      pronoun:'pronoun match',
+      neg_words:'nobody/nothing → positive tag',
+      i_am:'I am → aren’t I / am I not',
+      lets:'Let’s → shall we',
+      imperative:'imperative tags',
+      positive_main:'main clause positive',
+      negative_main:'main clause negative',
+      everyone:'everyone/somebody → they'
+    };
+    const tagText = t=>labelMap[t]||t;
+
+    const stDiv=document.getElementById('strengths');
+    stDiv.innerHTML = `<b>Strengths / จุดเด่น:</b> ` + (strengths.length
+      ? strengths.map(([t,c,tt])=>`<span class="tag">✅ ${tagText(t)} — ${c}/${tt}</span>`).join(' ')
+      : `<span class="small">— Keep going! / ฝึกต่อเนื่อง</span>`);
+
+    const wkDiv=document.getElementById('weaknesses');
+    wkDiv.innerHTML = `<b>Weak Areas / จุดที่ควรปรับปรุง:</b> ` + (weaknesses.length
+      ? weaknesses.map(([t,c,tt])=>`<span class="tag">⚠ ${tagText(t)} — ${c}/${tt}</span>`).join(' ')
+      : `<span class="small">— Great coverage! / ทำได้ดีมาก</span>`);
+
+    // Study plan
+    const weakList=[...new Set(weaknesses.map(w=>w[0]))];
+    document.getElementById('studyplan').innerHTML = generateStudyPlan(weakList);
+    report.classList.remove('hidden');
+    window.scrollTo({top:report.offsetTop-70,behavior:'smooth'});
+  }
+
+  function generateStudyPlan(weak){
+    const bullet=(t)=>`<li>• ${t}</li>`;
+    const focus = weak.length ? weak.map(t=>({
+      'structure':'Build “aux + pronoun” flashcards (EN-TH)',
+      'polarity':'Drill positive→negative and negative→positive tags',
+      'do_present':'Daily 10 items with do/does (present)',
+      'do_past':'Daily 10 items with did (past)',
+      'be':'Be-verb table: am/is/are/was/were → tags',
+      'modal':'Modal ladder: can/can’t, will/won’t, should/shouldn’t',
+      'pronoun':'Pronoun mapping chart (Sam→he, kids→they)',
+      'neg_words':'Practice nobody/nothing → positive tag',
+      'i_am':'Practice “I’m…, aren’t I?” vs “am I not?”',
+      'lets':'Role-play Let’s… , shall we?',
+      'imperative':'Polite request tags: will you / would you',
+      'positive_main':'Spot positive statements → negative tags',
+      'negative_main':'Spot negative statements → positive tags',
+      'everyone':'Indefinite subjects → they tags'
+    }[t] || t)).map(bullet).join('') : '<li>• Light review of all tag families each week</li>';
+
+    return `
+      <div class="row">
+        <b>Focus Areas (EN-TH) / จุดเน้น:</b>
+        <ul class="small">${focus}</ul>
+      </div>
+      <div class="row">
+        <b>Month 1 — Foundations / เดือนที่ 1: พื้นฐาน</b>
+        <ul>
+          <li>Week 1: Flashcards: aux + pronoun pairs (is→it, are→they, do→you…).</li>
+          <li>Week 2: Polarity drills: positive→negative, negative→positive.</li>
+          <li>Week 3: do/does/did practice with simple verbs (eat, play, like).</li>
+          <li>Week 4: “be” tags & pronoun matching mini-quizzes (10/day).</li>
+        </ul>
+      </div>
+      <div class="row">
+        <b>Month 2 — Application / เดือนที่ 2: ประยุกต์ใช้</b>
+        <ul>
+          <li>Week 5: Modals (can/will/should) in everyday contexts.</li>
+          <li>Week 6: Indefinites (everyone/nobody) → “they” tags; punctuation.</li>
+          <li>Week 7: Special cases: Let’s → shall we; I am → aren’t I / am I not.</li>
+          <li>Week 8: Dialogue practice with rising/falling intonation.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <b>Month 3 — Fluency & Review / เดือนที่ 3: คล่องแคล่ว</b>
+        <ul>
+          <li>Week 9: Mixed 20-item drills (track accuracy by skill).</li>
+          <li>Week 10: Write 5 mini-stories using 5 different tag types.</li>
+          <li>Week 11: Peer check for correct auxiliaries & pronouns.</li>
+          <li>Week 12: Final self-test & reflection; set next-term goals.</li>
+        </ul>
+      </div>`;
+  }
+
+  function submitQuiz(auto=false){
+    clearInterval(timer);
+    enableForm(false);
+    startBtn.disabled=true;
+    resetBtn.disabled=false;
+    const res=grade();
+    renderReport(res, auto);
+    localStorage.setItem('tag_q_g4_name',(document.getElementById('studentName').value||'').trim());
+  }
+
+  // ===== Wire up =====
+  function resetAll(){
+    started=false; clearInterval(timer);
+    cd.textContent=fmt(totalSec); fill.style.width='100%';
+    [...form.querySelectorAll('input[type="radio"]')].forEach(r=>{
+      r.checked=false; const opt=r.closest('.options'); if(opt){opt.classList.remove('correct','incorrect');}
+    });
+    [...form.querySelectorAll('select')].forEach(s=>{
+      s.value=''; const row=s.parentElement; row.classList.remove('correct','incorrect');
+    });
+    report.classList.add('hidden');
+    startBtn.disabled=false; resetBtn.disabled=true; enableForm(false);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+
+  startBtn.addEventListener('click', ()=>{
+    if(started) return;
+    started=true; enableForm(true);
+    startBtn.disabled=true; resetBtn.disabled=true; submitBtn.disabled=false;
+    startTimer();
+  });
+  submitBtn.addEventListener('click', ()=>submitQuiz(false));
+  resetBtn.addEventListener('click', resetAll);
+
+  // init
+  enableForm(false);
+  const saved=localStorage.getItem('tag_q_g4_name'); if(saved){ document.getElementById('studentName').value=saved; }
+</script>
+</body>
+</html>
